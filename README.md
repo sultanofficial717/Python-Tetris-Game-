@@ -81,25 +81,7 @@ Unlike basic Tetris implementations, this project features:
 
 ## 📸 Screenshots
 
-```
-┌─────────────────────────────────┐
-│         TETRIS GAME             │
-│  Player: YourName  Level: 5     │
-│  Score: 2500       High: 5000   │
-├──────────┬────────────────────┤
-│          │  NEXT:              │
-│  ▓▓      │  ┌──┐               │
-│  ▓▓▓▓    │  │▓▓│               │
-│    ▓▓    │  └──┘               │
-│          │                      │
-│  ▓   ▓▓  │  CONTROLS:          │
-│  ▓   ▓   │  ←/→ : Move         │
-│  ▓   ▓   │  ↓   : Soft Drop    │
-│  ▓▓▓▓▓   │  ↑   : Rotate       │
-│          │  SPACE: Hard Drop   │
-│          │  P   : Pause        │
-└──────────┴────────────────────┘
-```
+![Tetris gameplay](assets/screenshot.png)
 
 ## 🚀 Installation
 
